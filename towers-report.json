@@ -1,99 +1,99 @@
 {
- "asof": "2026-11-03",
- "max_last_mod": "2026-10-29",
+ "asof": "2026-12-01",
+ "max_last_mod": "2026-11-27",
  "stats": {
-  "rows": 2110289,
-  "kept": 1943759,
-  "non_mobile_band": 95323,
-  "unparsed": 238,
-  "other_licensee": 70969
+  "rows": 2202467,
+  "kept": 2034907,
+  "non_mobile_band": 95452,
+  "unparsed": 232,
+  "other_licensee": 71876
  },
  "sites_per_carrier": {
-  "TELUS": 15063,
-  "Bell": 10813,
-  "Rogers": 12092,
+  "TELUS": 14805,
+  "Bell": 10817,
+  "Rogers": 12153,
   "Freedom": 812,
-  "Vidéotron": 4122,
-  "SaskTel": 1151,
-  "Eastlink": 1189,
+  "Vidéotron": 4118,
+  "SaskTel": 1149,
+  "Eastlink": 1218,
   "Tbaytel": 524,
-  "SSi": 99
+  "SSi": 101
  },
  "nr_sites_per_carrier": {
-  "TELUS": 8007,
-  "Bell": 4739,
-  "Rogers": 7983,
+  "TELUS": 8337,
+  "Bell": 4774,
+  "Rogers": 8022,
   "Freedom": 0,
-  "Vidéotron": 1683,
-  "SaskTel": 984,
-  "Eastlink": 64,
+  "Vidéotron": 1786,
+  "SaskTel": 993,
+  "Eastlink": 127,
   "Tbaytel": 102,
   "SSi": 0
  },
  "top_licensees": [
   [
    "Bell Mobility Inc.",
-   959566
+   1075963
   ],
   [
    "Rogers Communications Canada Inc.",
-   439725
+   417467
   ],
   [
    "TELUS Communications Inc.",
-   308139
+   301810
   ],
   [
    "Vidéotron ltée",
-   63135
+   59727
   ],
   [
    "Telus – Regulatory Affairs",
-   53465
+   52569
   ],
   [
    "Xplore Inc.",
-   42417
+   43122
   ],
   [
    "Sasktel (AWS/PCS)",
-   23997
+   24157
   ],
   [
    "Saskatchewan Telecommunications",
-   22975
+   23168
   ],
   [
    "FIDO SOLUTIONS INC.",
-   19908
-  ],
-  [
-   "Bragg Communications Inc.",
-   15993
+   19976
   ],
   [
    "Bell Canada",
-   15909
+   18981
+  ],
+  [
+   "Bragg Communications Inc.",
+   17749
   ],
   [
    "Vidéotron Itée",
-   12496
+   14038
   ],
   [
    "Sasktel Mobility (Cell/PCS)",
-   10398
+   10413
   ],
   [
    "Xplore Spectrum 1 Network Limited Partnership",
-   6263
+   6298
   ],
   [
    "TELUS Communications Company",
-   3858
+   3887
   ],
   [
    "Sasktel (BRS) Eng. Manager - Wireless Networks",
-   3824
+   3882
   ],
   [
    "TBayTel - Mobility",
@@ -101,27 +101,27 @@
   ],
   [
    "Sasktel (PCS) Eng. Manager - Wireless Network",
-   2680
-  ],
-  [
-   "Videotron Ltd. dba Freedom Mobile",
-   2520
+   2693
   ],
   [
    "Bell MTS, a division of Bell Canada",
-   1736
+   2533
+  ],
+  [
+   "Videotron Ltd. dba Freedom Mobile",
+   2521
   ],
   [
    "LEMALU HOLDINGS LTD MCSNet",
    788
   ],
   [
-   "SSI Micro Ltd.",
-   466
+   "Sogetel Mobilité inc.",
+   476
   ],
   [
-   "Sogetel Mobilité inc.",
-   406
+   "SSI Micro Ltd.",
+   472
   ],
   [
    "Cogeco Connexion Inc.",
@@ -133,7 +133,7 @@
   ],
   [
    "Ecotel inc.",
-   177
+   195
   ],
   [
    "NEXICOM INC.",
@@ -155,27 +155,27 @@
  "radio_technology": [
   [
    "LTE",
-   1252993
+   1334253
   ],
   [
    "5GNR",
-   466472
+   478606
   ],
   [
    "5GDSS",
-   153797
+   152967
   ],
   [
    "HSPA",
-   50401
+   48923
   ],
   [
    "GSM",
-   19963
+   20022
   ],
   [
    "Other",
-   124
+   127
   ],
   [
    "Wi-Fi",
@@ -185,47 +185,47 @@
  "provinces": [
   [
    "ON",
-   13612
+   13635
   ],
   [
    "QC",
-   10603
+   10538
   ],
   [
    "BC",
-   10199
+   10135
   ],
   [
    "AB",
-   4861
+   4815
   ],
   [
    "NS",
-   1894
+   1910
   ],
   [
    "SK",
-   1265
-  ],
-  [
-   "MB",
-   1150
+   1263
   ],
   [
    "NB",
    1141
   ],
   [
+   "MB",
+   1104
+  ],
+  [
    "NL",
-   691
+   704
   ],
   [
    "PE",
-   239
+   241
   ],
   [
    "NT",
-   79
+   80
   ],
   [
    "NU",
@@ -271,5 +271,5 @@
    ]
   }
  ],
- "bytes": 640618
+ "bytes": 638362
 }
